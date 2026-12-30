@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+# Never commit unencrypted raw datasets
+*-export.json
+raw-data*.json

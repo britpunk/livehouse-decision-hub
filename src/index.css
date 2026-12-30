@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f2229;
+  --primary: #2463eb;
+  --primary-foreground: #f9fafb;
+  --secondary: #f3f4f6;
+  --muted: #f3f4f6;
+  --muted-foreground: #8f949e;
+  --border: #dfe2e7;
+  --success: #31a545;
+  --warning: #ed6e0c;
+  --destructive: #ef524d;
+  --radius: 0.5rem;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+  color: var(--foreground);
+  background-color: #f8fafc;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Range Slider */
+input[type="range"].app-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #e2e8f0;
+  outline: none;
+}
+
+input[type="range"].app-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #2463eb;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(36, 99, 235, 0.4);
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+input[type="range"].app-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type="range"].app-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #2463eb;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(36, 99, 235, 0.4);
+  cursor: pointer;
+}
